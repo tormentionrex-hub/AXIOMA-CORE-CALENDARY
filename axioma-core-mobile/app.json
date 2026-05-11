@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "AXIOMA CORE",
+    "slug": "axioma-core",
+    "scheme": "axioma",
+    "version": "1.0.0",
+    "plugins": ["expo-router"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": {} }
+  }
+}

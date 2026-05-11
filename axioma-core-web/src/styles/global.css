@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #08080f;
+  --surface: #0d0d18;
+  --card: #12121f;
+  --border: rgba(255,255,255,0.06);
+  --text: #f0f0f8;
+  --text-muted: #8888aa;
+  --accent: #7C3AED;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+}
